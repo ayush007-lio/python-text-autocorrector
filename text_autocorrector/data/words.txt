@@ -1,0 +1,12 @@
+hello
+world
+python
+project
+text
+autocorrect
+example
+simple
+input
+output
+programming
+language
